@@ -1,5 +1,3 @@
-## Application Content
-
 ***
 
 * The aim of this app is to develop a mobile application for a cryptocurrency auction system that can manage auctions and bids for top cryptocurrencies in the market. More than thousands of cryptocurrencies are included in this app for auctions. Those are selected with a pre-defined list of cryptocurrencies. In the admin dashboard, the real-time values of the cryptocurrencies are displayed using a public cryptocurrency API (CoinGecko). At the commencement of an auction by the admin, the users are provided with the opportunity to bid for the relevant cryptocurrency through this mobile app. The initial value of the auction will be automatically set using the previously mentioned public API and will remain constant throughout the auction.
