@@ -1,9 +1,9 @@
 ## Timeline 
 
-<img src=“” width=“75%”>
-![unnamed](https://user-images.githubusercontent.com/73846212/155592412-6fef5cc5-fc34-43dc-821e-0ab8fea4ef67.png)
+<img src="https://user-images.githubusercontent.com/73846212/155592412-6fef5cc5-fc34-43dc-821e-0ab8fea4ef67.png" width="75%" >
 
-## Extendability
+
+## Extendibility
 * Using Firebase for adding google sign in support
 * Getting the cryptocurrency symbols and names directly through a Public API
 * Improving the application for NFT auctions
