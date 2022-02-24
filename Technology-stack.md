@@ -1,4 +1,3 @@
-## Technology Stack
 ### Spring Boot
 The backend of the application will be built with Java using the spring-boot framework that uses the layered architecture. The database also will be generated through spring data JPA so it provides the ability to migrate to any DBMS. The dependency management of the backend will be done using Maven.
 
