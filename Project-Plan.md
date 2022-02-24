@@ -1,6 +1,7 @@
 ## Timeline 
 
-<img src="https://user-images.githubusercontent.com/27498587/155530344-bdc217e0-aa75-45a7-a13d-d36d390ab405.png" width="75%">
+<img src=“” width=“75%”>
+![unnamed](https://user-images.githubusercontent.com/73846212/155592412-6fef5cc5-fc34-43dc-821e-0ab8fea4ef67.png)
 
 ## Extendability
 * Using Firebase for adding google sign in support
