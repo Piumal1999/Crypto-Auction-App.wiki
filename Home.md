@@ -14,6 +14,6 @@
 ### Relavant Links
 * [Android App | Source Code](https://github.com/Piumal1999/Crypto-Auction-App)
 * [Backend | Source Code](https://github.com/Piumal1999/cryptobid-backend)
-* [Developer Guide (Backend)](https://github.com/Piumal1999/cryptobid-backend/blob/main/README.md)
+* [Developer Guide and API Documentation (Backend)](https://github.com/Piumal1999/cryptobid-backend/blob/main/README.md)
 * [Developer Guide (Frontend)](https://github.com/Piumal1999/Crypto-Auction-App/blob/main/README.md)
 
